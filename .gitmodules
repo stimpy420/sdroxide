@@ -9,7 +9,7 @@
 	url = https://github.com/knik0/faad2
 [submodule "vendor/xng"]
 	path = vendor/xng
-	url = https://github.com/airframesio/xng.git
+	url = https://github.com/stimpy420/xng.git
 [submodule "vendor/mercury"]
 	path = vendor/mercury
 	url = https://github.com/Rhizomatica/mercury
